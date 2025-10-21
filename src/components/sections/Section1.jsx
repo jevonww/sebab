@@ -10,7 +10,7 @@
         {/* Teks utama: PORTOFOLIO */}
         <div className="flex">
           {/* Kata pertama */}
-          <p className="cursor-default text-8xl font-bold">PORTO</p>
+          <p className="cursor-default text-8xl font-bold">OIꓶOℲ</p>
 
           {/* Kata kedua dengan efek outline */}
           <p
@@ -19,7 +19,7 @@
               WebkitTextStroke: '2px black',
             }}
           >
-            FOLIO
+            OꓕꓤOԀ
           </p>
         </div>
       </div>

@@ -32,6 +32,7 @@ export default function Section3() {
           <div className="flex justify-center gap-3">
             <SocialIcon src="/images/vscode.svg" alt="VSCode" tooltip="VSCode" />
             <SocialIcon src="/images/github.svg" alt="GitHub" tooltip="GitHub" />
+            <SocialIcon src="/images/chatgpt.svg" alt="ChatGPT" tooltip="ChatGPT" />
           </div>
         </div>
       </div>

@@ -8,24 +8,24 @@ export default function Home() {
       <Image src="/images/decor-bp.svg" alt="Description" width={400} height={400} className="absolute" />
 
       {/* Bagian konten pertama */}
-      <Section1 />
+      <Section1 />        
 
       {/* Dekorasi kanan tengah (ungu/pink) */}
       <Image
         src="/images/decor-pg.svg"
         alt="Description"
-        width={400}
+        width={300}
         height={400}
         className="absolute right-0 bottom-1/2 rotate-90"
       />
 
       {/* Dekorasi kiri tengah (kuning) */}
       <Image
-        src="/images/decor-yw.svg"
+        src="/images/decor-pg.svg"
         alt="Description"
-        width={400}
-        height={400}
-        className="absolute bottom-1/2 left-0 translate-y-full"
+        width={300}
+        height={300}
+        className="absolute bottom-1/2 left-0 translate-y-full rotate-90"
       />
 
       {/* Bagian konten kedua */}
